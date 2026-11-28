@@ -1,0 +1,33 @@
+{
+  "id":"second_in_command_exploration",
+  "name":"C-Exploration Aptitude for Second-in-Command",
+  "author":"Chris3s",
+  "utility": "false",
+  "version":"0.1.0",
+  "description":"An aptitude for the SiC mod introducing a logistics automation hybrid.",
+  "gameVersion": "0.98.5a-RC9",
+  "modPlugin": "second_in_command.SCExplorationModPlugin",
+  "jars":["jars/C-Exploration_Aptitude.jar"],
+  "dependencies": [
+    {
+      "id": "second_in_command",
+      "name": "Second-in-Command"
+    },
+    {
+      "id": "lw_lazylib",
+      "name": "LazyLib"
+    },
+    {
+      "id": "MagicLib",
+      "name": "MagicLib"
+    },
+    {
+      "id": "lunalib",
+      "name": "LunaLib"
+    },
+    {
+      "id": "shaderLib",
+      "name": "GraphicsLib"
+    }
+  ]
+}

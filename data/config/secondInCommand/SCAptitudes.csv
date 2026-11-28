@@ -1,0 +1,5 @@
+id,name,categories,spawnWeight,color,tags,order,plugin
+#All aptitudes require a matching entry in default_ranks.json: executive_officer_aptitudeId,,#can not use multiple aptitudes of the same category,"#Used for Procgen, not for NPCs. NPCs are decided in the plugin",,,,
+,,,,,,,
+,,,,,,,
+sc_exploration,Exploration,"sc_cat_automated, sc_cat_logistical",1.0,"130, 255, 203, 255","startingOption,",888,second_in_command.skills.exploration.AptitudeExploration
